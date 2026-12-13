@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Benhafsa Mehadji Kaddour">
+<rect width="840" height="220" rx="12" fill="#0D1117" stroke="#30363D"/>
+<rect x="40" y="48" width="4" height="124" rx="2" fill="#58A6FF"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="64" y="90" font-size="40" font-weight="700" fill="#F0F6FC">Benhafsa Mehadji Kaddour</text>
+<text x="64" y="128" font-size="22" fill="#58A6FF">Full-Stack | Mobile | IoT Developer</text>
+<text x="64" y="164" font-size="17" fill="#8B949E">Computer Science | Master 2 | Class of 2027 (expected)</text>
+</g>
+</svg>

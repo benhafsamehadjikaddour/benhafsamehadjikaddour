@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Benhafsa Mehadji Kaddour: Full-Stack, Mobile and IoT Developer">
+  <rect width="1200" height="300" rx="16" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#30363d"/>
+  <g stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2" fill="none">
+    <path d="M1000 70h60v60h80M1000 150h100v80M960 110h40v120h60"/>
+  </g>
+  <g fill="#2dd4bf"><circle cx="1000" cy="70" r="6"/><circle cx="1140" cy="130" r="6"/><circle cx="1000" cy="150" r="6"/><circle cx="1100" cy="230" r="6"/><circle cx="960" cy="110" r="6"/><circle cx="1060" cy="230" r="6"/></g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="64" y="128" font-size="58" font-weight="700" fill="#f0f6fc">Benhafsa Mehadji Kaddour</text>
+    <text x="64" y="186" font-size="30" fill="#2dd4bf">Full-Stack · Mobile · IoT Developer</text>
+    <text x="64" y="236" font-size="24" fill="#8b949e">Computer Science Master’s student · Class of 2027 (expected)</text>
+  </g>
+</svg>
