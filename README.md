@@ -91,3 +91,6 @@ A restaurant management platform featuring food ordering, reservations, customer
 ## Contact
 
 - **GitHub:** [@benhafsamehadjikaddour](https://github.com/benhafsamehadjikaddour)
+- - **LinkedIn:** [Mehadji Kaddour](https://linkedin.com/in/mehadji-kaddour-benhafsa-868794380)
+- **Portfolio:** [Visit my portfolio](https://kaddour-benhafsa.vercel.app/)
+- **Email:** benhafsamehadjikaddour@gmail.com
